@@ -1,0 +1,7 @@
+{
+  "name": "CyberGuard AI",
+  "description": "AI-powered cybercrime detection and legal guidance tool based on BNS and international laws.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
