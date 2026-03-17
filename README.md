@@ -28,10 +28,11 @@ This project is an AI-powered Cybercrime Detection App that analyzes user input 
 <img width="940" height="790" alt="image" src="https://github.com/user-attachments/assets/25c52e89-3318-450d-af26-c22ff522abcc" />
 <img width="886" height="777" alt="image" src="https://github.com/user-attachments/assets/45061cca-aef0-4a2d-ba9c-4d47562a9973" />
 <img width="868" height="778" alt="image" src="https://github.com/user-attachments/assets/76b4d9f4-18c7-44af-b86c-08f3fe057516" />
+<img width="632" height="748" alt="image" src="https://github.com/user-attachments/assets/3e9567b5-bcf3-46b7-a471-30137b8cecf7" />
 
 
 🎥 Demo Video
-(Add your demo video link here)
+
 
 🌍 Impact
 This solution helps users stay safe online by identifying cyber threats early. It can be useful for students, professionals, and anyone using digital platforms.
