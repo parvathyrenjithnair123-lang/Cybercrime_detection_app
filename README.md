@@ -48,6 +48,7 @@ This solution helps users stay safe online by identifying cyber threats early. I
 2. Install dependencies:
 3. Add your Gemini API key in `.env.local`
 4. Run the app
+https://aistudio.google.com/apps/043b0fc2-4334-41aa-97ea-89d63abe1f2c?showPreview=true&showAssistant=true
 
 🙌 Acknowledgements
 - Google AI Studio for AI capabilities
